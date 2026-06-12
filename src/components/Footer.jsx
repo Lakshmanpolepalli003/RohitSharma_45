@@ -85,7 +85,7 @@ export default function Footer() {
           style={{ borderTop: '1px solid rgba(255,255,255,0.05)' }}
         >
           <p className="text-xs text-gray-500 text-center sm:text-left">
-            © 2025 Hitman Fan Tribute. All rights reserved. Not affiliated with Rohit Sharma or BCCI.
+            © Hitman Fan Tribute. All rights reserved. Not affiliated with Rohit Sharma or BCCI.
           </p>
           <div className="flex items-center gap-2">
             <span className="text-xs text-gray-500">Made with</span>
